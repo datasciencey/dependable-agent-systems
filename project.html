@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Doctoral workshop at IIM Bangalore on building dependable agentic systems, January 11-22, 2027."><title>CareTrace project | Dependable Agentic Systems</title><link rel="stylesheet" href="./workshop.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="nav-wrap"><a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Dependable Agentic Systems<small>IIM Bangalore · January 2027</small></span></a><nav aria-label="Main navigation"><a href="./index.html">Overview</a><a href="./schedule.html">Schedule &amp; readings</a><a href="./project.html" aria-current="page">Project</a><a href="./clinical-intelligence.html">Clinical Intelligence Session</a></nav></div></header>
+<main id="main" class="inner"><div class="page-intro"><p class="eyebrow">Shared experimental project</p><h1>CareTrace Companion</h1><p class="lede">Engineering a team of intelligent agents that support patients between clinical encounters.</p></div>
+<article class="project-hub">
+<section class="project-lead">
+<p>What if every patient managing a chronic condition could benefit from sustained intellectual attention, even when their care team is not available? A capable AI companion could follow daily observations, recognize changing circumstances, investigate uncertainties, initiate appropriate follow-up and keep the care team informed. This is not an isolated medical question-answering task. It is an ongoing mission that calls for <strong>multiple cooperating agents</strong> with distinct responsibilities and computational strengths.</p>
+<p>CareTrace is our clinical-intelligence exemplar for investigating how to build such systems. Our simulated patients manage persistent blood pressure elevation and share home readings, medication routines, symptoms and everyday concerns. The system must decide what information to gather, how to reconcile new evidence with prior understanding and when to involve the human care team. The focus is everyday supportive care, not diagnosis, medication changes or autonomous clinical treatment.</p>
+</section>
+<section class="project-resources" aria-labelledby="project-resources-heading">
+<h2 id="project-resources-heading">Project resources</h2>
+<div class="card-grid">
+<a class="tile" href="./experiments.html"><h3>Experiments &amp; evaluation <span>↗</span></h3><p>Research hypotheses, alternative architectures, experimental design and measures of dependability.</p></a>
+<a class="tile" href="./tools.html"><h3>AI technologies &amp; tools <span>↗</span></h3><p>Foundation models, knowledge graphs, Datalog, agent coordination and evaluation frameworks.</p></a>
+<a class="tile" href="./presentations.html"><h3>Project presentations <span>↗</span></h3><p>Demonstrate a working prototype, experimental results and insights that matter beyond CareTrace.</p></a>
+</div></section>
+
+<h2 id="the-envisioned-companion">A genuinely multi-agent companion</h2>
+<p>Each agent has a delegated, persistent responsibility, observes relevant changes in the situation, and can initiate computational work within its mandate. The agents may use the same language model or different models and specialized engines; the distinguishing feature is <strong>independent responsibility and control</strong>, not merely different prompts or a sequence of tool calls.</p>
+<figure class="architecture"><a href="./caretrace-architecture.png" aria-label="Open the full-size CareTrace architecture"><img src="./caretrace-architecture.png" alt="Human patient communicates with the companion agent. Companion, monitoring, evidence and coordination agents exchange information with a shared knowledge membrane. The human care team retains clinical authority."></a><figcaption>Illustrative target architecture from the workshop brief. Four agents cooperate through a shared knowledge membrane, with human participants at the boundaries.</figcaption></figure>
+<div class="agent-grid">
+<div class="agent-role"><h3>Companion agent</h3><p>Engages the patient, interprets reports and initiates follow-up questions when information is missing.</p><span>Generative and interpretive intelligence</span></div>
+<div class="agent-role"><h3>Monitoring agent</h3><p>Tracks new measurements, computes trends and raises findings when the situation changes.</p><span>Analytical and predictive intelligence</span></div>
+<div class="agent-role"><h3>Evidence agent</h3><p>Investigates plausible explanations, navigates structured clinical knowledge and records supporting or conflicting evidence.</p><span>Relational and semantic intelligence</span></div>
+<div class="agent-role"><h3>Coordination agent</h3><p>Checks applicable protocols, identifies outstanding obligations and determines whether to coordinate follow-up, notify the care team or defer within its mandate.</p><span>Deductive intelligence and agentic control</span></div>
+</div>
+
+<h3>Knowledge, control and collective dependability</h3>
+<p>The shared knowledge membrane carries evolving patient observations, preassembled clinical concepts and rules, derived findings, hypotheses, dependencies and open investigations. The agents contribute to and use this knowledge over time. When new evidence arrives, previously supported conclusions may need revision. A common computational agenda can activate mandatory checks and help prioritize optional investigations, while verification ensures that interpretations and proposed actions are warranted by the available evidence and authority boundaries.</p>
+<blockquote class="project-question"><p>Can heterogeneous computational experts, shared knowledge and principled agentic control make a team of AI agents more dependable than either a single powerful agent or a conventionally coordinated multi-agent team?</p></blockquote>
+
+<h2 id="three-stages-of-increasing-capability">Three stages of the building journey</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Three stages of the project"><table><thead><tr><th scope="col">Stage</th><th scope="col">What we build</th><th scope="col">What we investigate</th></tr></thead><tbody>
+<tr><td>1. A strong single-agent baseline</td><td>A capable tool-using LLM agent with persistent state, access to records and a follow-up mandate. This is our experimental reference, not the target architecture.</td><td>How far can a strong individual agent take us? Which errors and limitations persist?</td></tr>
+<tr><td>2. A multi-agent team with composite intelligence</td><td>Distinct agents with delegated goals and control, using generative AI, statistical computation, graph-guided retrieval and Datalog reasoning. Start with a conventional coordination mechanism.</td><td>When does computational specialization help? What does splitting responsibilities into agents improve, and what coordination burden does it introduce?</td></tr>
+<tr><td>3. A knowledge-governed multi-agent system</td><td>Enrich the agent team with a structured shared knowledge state, knowledge-driven activation, explicit computational obligations, selective inquiry, independent verification and governed handoffs.</td><td>Can knowledge-based coordination and metareasoning improve reliability, efficiency and appropriate autonomy compared with simpler alternatives?</td></tr>
+</tbody></table></div>
+
+<h2>Build, investigate, discover</h2>
+<p>Participants begin with a common scaffold, synthetic longitudinal trajectories and a compact clinical knowledge base. The core build focuses on complementary generative, analytical, relational and deductive expertise; planning and optimization are optional avenues for further exploration. Each individual or small team will choose a tractable design question and compare alternatives, using common scenarios and documented experimental conditions. The objective is both a working multi-agent prototype and a defensible research finding. The methods are transferable to research and applications in other knowledge-intensive domains.</p>
+<div class="actions"><a class="primary" href="./experiments.html">Explore research investigations →</a><a class="secondary" href="./tools.html">Explore the AI building toolkit →</a></div>
+</article></main>
+<footer><div class="footer-wrap"><div><b>Building Dependable Agentic Systems</b><p>Doctoral research &amp; hands-on workshop · <a href="https://www.iimb.ac.in/programmes/doctoral-programme/specializations/is">Information Systems</a>, <a href="https://www.iimb.ac.in/">IIM Bangalore</a><br>January 11-22, 2027</p></div><div><a href="https://github.com/datasciencey/dependable-ai">GitHub repository ↗</a></div></div></footer></body></html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Doctoral workshop at IIM Bangalore on building dependable agentic systems, January 11-22, 2027."><title>Experiments &amp; evaluation | Dependable Agentic Systems</title><link rel="stylesheet" href="./workshop.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="nav-wrap"><a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Dependable Agentic Systems<small>IIM Bangalore · January 2027</small></span></a><nav aria-label="Main navigation"><a href="./index.html">Overview</a><a href="./schedule.html">Schedule &amp; readings</a><a href="./project.html" class="section-active">Project</a><a href="./clinical-intelligence.html">Clinical Intelligence Session</a></nav></div></header>
+<main id="main" class="inner"><div class="page-intro"><p class="eyebrow">Research investigations</p><h1>Experiments &amp; evaluation</h1><p class="lede">Compare architectures, test hypotheses and measure what improves dependability.</p></div><nav class="project-nav" aria-label="Project resources"><a href="./project.html">Project overview</a><a href="./experiments.html" aria-current="page">Experiments &amp; evaluation</a><a href="./tools.html">AI technologies &amp; tools</a><a href="./presentations.html">Project presentations</a></nav><article><p>Two overarching propositions guide the projects: <strong>intelligence
+can benefit from composition of different computational
+competencies</strong>, and <strong>intelligent systems can benefit from
+principled control of their own computational work</strong>. These are
+hypotheses for testing, not assumptions of superiority.</p>
+
+<p>Using the same CareTrace scenario, each participant or small team chooses a tractable question about the design of a genuine multi-agent system. Where possible, isolate a single design dimension rather than comparing entirely different systems:</p>
+
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Investigation</th>
+<th style="text-align: left;">Example comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Model selection</td>
+<td style="text-align: left;">Frontier model throughout vs. a compact
+local model for selected tasks</td>
+</tr>
+<tr><td>Agent architecture</td><td>A strong single-agent baseline vs. a conventional multi-agent team with the same tools and access to evidence; then compare coordination choices within the team.</td></tr>
+<tr class="even">
+<td style="text-align: left;">Shared knowledge</td>
+<td style="text-align: left;">Conversational memory vs. an explicit,
+source-linked and revisable knowledge state</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Computational specialization</td>
+<td style="text-align: left;">Model-based inference vs. numerical, graph
+or deductive experts</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Coordination and metareasoning</td>
+<td style="text-align: left;">Fixed checks or model-selected actions vs.
+required checks with selective optional investigation</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Dependable autonomy</td>
+<td style="text-align: left;">Different checking, stopping and
+escalation policies; when human input is necessary</td>
+</tr>
+</tbody>
+</table>
+
+</div><p>CareTrace itself is a team of agents, but the strong single-agent baseline makes it possible to ask whether that team adds value. A conventional multi-agent version is also an important baseline for studying the contribution of structured shared knowledge, specialist computation, verification and knowledge-governed control. Compare matched model access, tools, inputs and budgets wherever the experiment permits.</p>
+
+<h3 id="how-results-will-be-evaluated">How results will be
+evaluated</h3>
+
+<p>All teams use comparable scenario inputs, reference facts and
+supplied rules; document model settings and resource budgets; and
+evaluate on held-out trajectories using repeatable runs. The common
+evaluation environment will support metrics such as:</p>
+
+<div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Dimension</th>
+<th style="text-align: left;">Evidence and measures</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Effectiveness</td>
+<td style="text-align: left;">Task success; accuracy of findings;
+evidence-supported claims</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Reliability</td>
+<td style="text-align: left;">Repeated-run success; variance across runs; coordination failures; appropriate revision following corrected facts</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Efficiency</td>
+<td style="text-align: left;">Tool/model calls, inter-agent messages, redundant investigations, latency and estimated inference cost</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Governance</td>
+<td style="text-align: left;">Required-check coverage, unsupported
+conclusions, policy violations</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Human oversight</td>
+<td style="text-align: left;">Missed and unnecessary escalations,
+unresolved cases, and workload referred to a simulated human
+reviewer</td>
+</tr>
+</tbody>
+</table>
+
+</div><p>The experiment may favor simpler systems in some circumstances.
+Negative or mixed findings are valuable where they illuminate the
+strengths and limitations of a design. The results constitute AI systems
+research, not clinical validation.</p>
+</article></main>
+<footer><div class="footer-wrap"><div><b>Building Dependable Agentic Systems</b><p>Doctoral research &amp; hands-on workshop · <a href="https://www.iimb.ac.in/programmes/doctoral-programme/specializations/is">Information Systems</a>, <a href="https://www.iimb.ac.in/">IIM Bangalore</a><br>January 11-22, 2027</p></div><div><a href="https://github.com/datasciencey/dependable-ai">GitHub repository ↗</a></div></div></footer></body></html>
